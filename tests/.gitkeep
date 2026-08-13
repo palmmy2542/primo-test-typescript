@@ -1,0 +1,8 @@
+# This directory holds unit tests for the merge function.
+
+# Add your test files here using the naming convention:
+#   merge.test.ts
+#   *.test.ts
+#
+# Jest is configured (see jest.config.js) to pick up any file matching
+# `**/*.test.ts` inside this directory.

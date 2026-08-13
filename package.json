@@ -1,0 +1,29 @@
+{
+  "name": "prismo-test-typescript",
+  "version": "1.0.0",
+  "description": "TypeScript project that merges three pre-sorted collections into ascending order without using any sorting function.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "clean": "rm -rf dist coverage"
+  },
+  "keywords": [
+    "typescript",
+    "merge",
+    "algorithm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
